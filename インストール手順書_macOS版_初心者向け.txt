@@ -156,25 +156,17 @@ Anthropic のサイトで無料で取得できます。
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-　STEP 7　Mac 用の起動スクリプトを作成する
+　STEP 7　起動スクリプトに実行権限を付与する
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Windows の「起動.bat」に相当する Mac 用の起動ファイルを作成します。
+「起動.sh」はすでにリポジトリに含まれています。
+Mac で実行できるよう、権限の設定だけ行います。
 
-▶ ターミナルに以下をコピー＆ペーストして Enter を押してください
-
-cat > ~/Desktop/suno-lyrics-generator/起動.sh << 'EOF'
-#!/bin/bash
-cd "$(dirname "$0")"
-echo "SUNO 歌詞ジェネレーターを起動中..."
-python3 -m streamlit run app.py --server.port 8510 --browser.gatherUsageStats false
-EOF
-
-続けてこちらも入力してください（実行権限を付与）：
+▶ ターミナルに以下を入力して Enter を押してください
 
   chmod +x ~/Desktop/suno-lyrics-generator/起動.sh
 
-これで「起動.sh」というファイルが作成されます。
+これで「起動.sh」をダブルクリックで使えるようになります。
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -184,7 +176,7 @@ EOF
 ▶ 方法A　ターミナルから起動（毎回これでもOK）
 
   cd ~/Desktop/suno-lyrics-generator
-  python3 -m streamlit run app.py --server.port 8510
+  python3 -m streamlit run app.py --server.port 8515
 
 ▶ 方法B　起動スクリプトをダブルクリック（STEP 7 を実施した場合）
 
@@ -197,13 +189,13 @@ EOF
 ターミナルに以下のメッセージが表示されます：
 
   You can now view your Streamlit app in your browser.
-  Local URL: http://localhost:8510
+  Local URL: http://localhost:8515
 
 数秒後にブラウザが自動で開き、アプリ画面が表示されます。
 
 ★ ブラウザが開かない場合
 　Safari や Chrome のアドレスバーに以下を入力してください：
-　http://localhost:8510
+　http://localhost:8515
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -243,7 +235,7 @@ EOF
 
 ------------------------------------------------------
 
-【問題】「Port 8510 is not available」と表示される
+【問題】「Port 8515 is not available」と表示される
 【対処】ポートを変えて起動してください
   python3 -m streamlit run app.py --server.port 8520
 
@@ -256,7 +248,7 @@ EOF
 
 【問題】ブラウザが開かない
 【対処】ブラウザのアドレスバーに直接入力
-  http://localhost:8510
+  http://localhost:8515
 
 ------------------------------------------------------
 
@@ -269,7 +261,7 @@ EOF
 【問題】起動スクリプト（起動.sh）が開かない
 【対処】ターミナルから直接起動してください（方法A）
   cd ~/Desktop/suno-lyrics-generator
-  python3 -m streamlit run app.py --server.port 8510
+  python3 -m streamlit run app.py --server.port 8515
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -279,7 +271,7 @@ EOF
 ① ターミナルを開く
 ② 以下を入力して Enter
 
-  cd ~/Desktop/suno-lyrics-generator && python3 -m streamlit run app.py --server.port 8510
+  cd ~/Desktop/suno-lyrics-generator && python3 -m streamlit run app.py --server.port 8515
 
 ③ ブラウザでアプリが開いたら「✨ 歌詞を作成」ボタンを押すだけ！
 
