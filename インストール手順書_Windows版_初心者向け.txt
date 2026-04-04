@@ -139,8 +139,8 @@ STEP 4　Claude Code でアプリを入手・起動する
 　手順：
 　1. git clone でこのフォルダーにダウンロード
 　2. 必要なライブラリを pip install -r requirements.txt でインストール
-　3. アプリを streamlit run app.py --server.port 8510 で起動
-　4. ブラウザで http://localhost:8510 を開いて確認
+　3. アプリを streamlit run app.py --server.port 8515 で起動
+　4. ブラウザで http://localhost:8515 を開いて確認
 ─────────────────────────────────────
 
 6. Claude Code が自動でダウンロードと設定を行います
@@ -155,7 +155,7 @@ STEP 5　アプリを使う
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ブラウザで以下のURLを開く
-   http://localhost:8510
+   http://localhost:8515
 
 2. 画面左のサイドバーに
    STEP 3 で取得した API キー（sk-ant-〇〇〇）を貼り付ける
@@ -215,7 +215,7 @@ A. AI による歌詞生成にはインターネット接続が必要です。
 Q. スマホでも使えますか？
 A. スマホのブラウザからPCのURLにアクセスすれば
    同じWi-Fiに繋がっている場合は使えます。
-   （http://PCのIPアドレス:8510）
+   （http://PCのIPアドレス:8515）
 
 Q. アプリを消したいときは？
 A. suno_lyrics_app フォルダーをごみ箱に入れるだけでOKです。

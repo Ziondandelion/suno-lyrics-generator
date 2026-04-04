@@ -1,5 +1,10 @@
 # APIキー（絶対にGitHubに上げない）
 .env
+API_key.txt
+
+# 開発用スクリプト（配布不要）
+capture_screenshots.py
+make_guide.py
 
 # Python
 __pycache__/
