@@ -79,3 +79,47 @@ python3 -m streamlit run app.py --server.port 8515
 |---|---|
 | Windows 10/11 | 起動.bat |
 | macOS 12 以降 | 起動.sh |
+
+---
+
+## ⚡ Claude Code でワンクリックセットアップ
+
+Claude Code を使うと、インストールから起動まですべて自動で行えます。  
+以下の指示文をそのまま Claude Code のチャットに貼り付けてください。
+
+### Windows の場合
+
+```
+以下の手順でSUNO歌詞ジェネレーターをセットアップして起動してください。
+
+1. デスクトップに「suno-lyrics-generator」フォルダがなければ作成
+2. 以下のGitHubリポジトリをクローン（またはすでにあればそのまま使用）
+   https://github.com/moonlightmilewk1984-star/suno-lyrics-generator.git
+   クローン先：デスクトップ
+3. 必要なライブラリをインストール
+   pip install -r requirements.txt
+4. アプリを起動
+   streamlit run app.py --server.port 8515
+5. ブラウザで http://localhost:8515 が開けば完了
+```
+
+### macOS の場合
+
+```
+以下の手順でSUNO歌詞ジェネレーターをセットアップして起動してください。
+（macOS環境です。python3とpip3コマンドを使用してください）
+
+1. デスクトップに「suno-lyrics-generator」フォルダがなければ作成
+2. 以下のGitHubリポジトリをクローン（またはすでにあればそのまま使用）
+   https://github.com/moonlightmilewk1984-star/suno-lyrics-generator.git
+   クローン先：デスクトップ
+3. 必要なライブラリをインストール
+   pip3 install -r requirements.txt
+4. 起動スクリプトに実行権限を付与
+   chmod +x 起動.sh
+5. アプリを起動
+   python3 -m streamlit run app.py --server.port 8515
+6. ブラウザで http://localhost:8515 が開けば完了
+```
+
+> **Claude Code の入手先：** [claude.ai/download](https://claude.ai/download)
